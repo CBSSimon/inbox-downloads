@@ -1,0 +1,11 @@
+{
+  "version": "0.1.44",
+  "notes": "Build 44",
+  "pub_date": "2026-12-03T17:45:33Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa0FvMWE5Umo4Uk81NzBqZncyQzBLV0ovOERRbFpUVlN5REVBVEVKZ3hzckxOeWo5RUZNUW80VDYwSmhzWEI5NEE0M3UvbjRkSFZacGNwSGN0aERiVGlnTkZWZitEOHc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzE5OTIxCWZpbGU6SW5ib3hfMC4xLjQ0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNDQKQ2ZhN2JUdUNHMkNtQmJpaXBhMkxpb29WWjJ5QzNNWUplQXUzYXVEMWZQcFNBWjJwcmlqcHZlRU13R3A1bHBkSUlWTWR0K1R6Q3J3MkgvNWR4U3RHQ0E9PQo=",
+      "url": "https://cbssimon.github.io/inbox-downloads/windows/Inbox-setup-44.exe"
+    }
+  }
+}
