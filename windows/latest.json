@@ -1,0 +1,11 @@
+{
+  "version": "0.1.70",
+  "notes": "Build 70",
+  "pub_date": "2026-12-11T20:51:34Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa0FvMWE5Umo4UklMY1dsUkNOQnppMmIraG1saEJqaXl6c2dLVGJVMFNMakthbnFtYzE2Q1lmTlNDenpiblQrK1Z6T0p2dTU1bkZ4azB1NzVhTWRhODNiZWx6VXNyU3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDIyMjg0CWZpbGU6SW5ib3hfMC4xLjcwX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuNzAKVE5OeTRGK3BOWVg5L0dHQm1zc3IzY1JyWDlSbEpWZ2pFT1NTWEpLSTROeWI3VGpoK21WTHVudXpyaUJvTVpLbFpwdXhGR2FPblJ1OFRjckx0Y3JvQ2c9PQo=",
+      "url": "https://cbssimon.github.io/inbox-downloads/windows/Inbox-setup-70.exe"
+    }
+  }
+}

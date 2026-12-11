@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Inbox downloads</title>
+<style>
+  :root{--red:#A61D31;--ink:#1d1d1f;--muted:#6b6b70;--bg:#eceef1;--card:#fff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  header{background:#111;color:#fff;padding:14px 16px;border-bottom:3px solid var(--red)}
+  header b{font-weight:700;letter-spacing:.04em}
+  header span{color:#c9c9cf;margin-left:8px}
+  main{max-width:760px;margin:0 auto;padding:28px 16px 40px}
+  h1{margin:0 0 6px;font-size:26px}
+  .lead{margin:0 0 22px;color:var(--muted)}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+  .card{background:var(--card);border-radius:10px;padding:20px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+  .card h2{margin:0;font-size:20px}
+  .sub{margin:2px 0 16px;color:var(--muted);font-size:14px}
+  .btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;font-weight:600;padding:10px 20px;border-radius:6px}
+  .btn:hover{filter:brightness(1.1)}
+  .meta{margin:12px 0 0;color:var(--muted);font-size:13px}
+  .note{margin:24px 0 0;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<header><b>CBS RACING</b><span>Inbox</span></header>
+<main>
+  <h1>Inbox</h1>
+  <p class="lead">Download the app. Once installed, it updates itself from Settings &rarr; Updates.</p>
+  <div class="cards">
+    <section class="card">
+      <h2>Windows</h2>
+      <p class="sub">Installer for Windows 10 and 11</p>
+      <a class="btn" href="windows/Inbox-setup.exe">Windows installer</a>
+      <p class="meta">Version 0.1.70 &middot; 11 December 2026</p>
+    </section>
+    <section class="card">
+      <h2>Android</h2>
+      <p class="sub">APK for Android phones</p>
+      <a class="btn" href="android/Inbox-70.apk">Android APK</a>
+      <p class="meta">Version 0.1.70 &middot; 11 December 2026</p>
+    </section>
+  </div>
+  <p class="note">The app needs a CBS Racing HQ sign-in.</p>
+</main>
+</body>
+</html>
