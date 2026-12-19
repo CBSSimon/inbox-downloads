@@ -1,0 +1,11 @@
+{
+  "version": "0.1.84",
+  "notes": "Build 84",
+  "pub_date": "2026-12-19T15:57:59Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa0FvMWE5Umo4Uk9ySWwrKzU4UExyR0tTdmx1Qk9va1BvZ29Ccmp6N0JCbnQvV1VlYVk0ZGphcmtTc2J4NGdKYVk3b1ZELzYrUndTU1ptSUlBK1V3QzlNL05MZTA1Y2djPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njk1ODY4CWZpbGU6SW5ib3hfMC4xLjg0X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuODQKSFcrcXZ4OWI4bWJJQ3p5enFyMDBCVkRjZEdNbE9JRVI5ZlNxUjdzVFNieitmczNONzRjY1ovZnhDUDBsVmtQb1JZakkrK1piTXl6b25OSitKKzIwRGc9PQo=",
+      "url": "https://cbssimon.github.io/inbox-downloads/windows/Inbox-setup-84.exe"
+    }
+  }
+}
