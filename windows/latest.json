@@ -1,0 +1,11 @@
+{
+  "version": "0.1.89",
+  "notes": "Build 89",
+  "pub_date": "2026-12-19T16:42:49Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUa0FvMWE5Umo4UkhjSTh1NFpKM3RSUnBmdyt5ZWZFbU1qNmRGbExGbzR3c2JPZkRkM3BJRFU4Vlp0UW8xc0R4eUhGc2x2SER5K0M2TWRMV0dlQVFtYTBrcXFsOHV3emdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Njk4NTU3CWZpbGU6SW5ib3hfMC4xLjg5X3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjEuODkKNWlCNElwa1lCaGdPbW1RVmlENEkxS1IwVHBqcU9ybkwzeGZrU09WcXFUNzBXMTFqL0xuWCt2Q3RJTDEva3NpVURiU2NCUUdXMUJlV2UzdUxLV2ZOQ2c9PQo=",
+      "url": "https://cbssimon.github.io/inbox-downloads/windows/Inbox-setup-89.exe"
+    }
+  }
+}
